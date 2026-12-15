@@ -17,10 +17,13 @@ for p in ["parca-before", "parca-after", "go-before", "go-after"]:
     for f in FUNCS:
         for line in txt.splitlines():
             cols = line.split()
-            if len(cols) >= 6 and " ".join(cols[5:]).replace(" (inline)", "") == f:
+            name = " ".join(cols[5:])
+            for suffix in (" (inline)", " (partial-inline)"):
+                name = name.removesuffix(suffix)
+            if len(cols) >= 6 and name == f:
                 shares[f] = float(cols[4].rstrip("%"))
                 break
         else:
-            shares[f] = 0.0
+            shares[f] = None  # not in the top 60 nodes of this profile
     out[p] = {"total": total, "cum_pct": shares}
 print(json.dumps(out, indent=2))

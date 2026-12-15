@@ -3,11 +3,11 @@
     "total": "292.05s",
     "cum_pct": {
       "main.normalizeRoute": 20.04,
-      "main.clientFamily": 0.0,
+      "main.clientFamily": 42.28,
       "regexp.MustCompile": 46.93,
-      "regexp.compile": 0.0,
-      "main.validEmail": 0.0,
-      "main.eventID": 0.0,
+      "regexp.compile": 46.77,
+      "main.validEmail": null,
+      "main.eventID": null,
       "encoding/json.(*Decoder).Decode": 4.2,
       "runtime.mallocgc": 22.24,
       "runtime.gcBgMarkWorker": 11.3
@@ -16,15 +16,15 @@
   "parca-after": {
     "total": "108.32s",
     "cum_pct": {
-      "main.normalizeRoute": 0.0,
-      "main.clientFamily": 0.0,
-      "regexp.MustCompile": 0.0,
-      "regexp.compile": 0.0,
-      "main.validEmail": 0.0,
-      "main.eventID": 0.0,
+      "main.normalizeRoute": null,
+      "main.clientFamily": 37.85,
+      "regexp.MustCompile": null,
+      "regexp.compile": null,
+      "main.validEmail": null,
+      "main.eventID": null,
       "encoding/json.(*Decoder).Decode": 10.5,
-      "runtime.mallocgc": 0.0,
-      "runtime.gcBgMarkWorker": 0.0
+      "runtime.mallocgc": null,
+      "runtime.gcBgMarkWorker": null
     }
   },
   "go-before": {
@@ -34,7 +34,7 @@
       "main.clientFamily": 45.34,
       "regexp.MustCompile": 48.34,
       "regexp.compile": 48.34,
-      "main.validEmail": 0.0,
+      "main.validEmail": null,
       "main.eventID": 3.61,
       "encoding/json.(*Decoder).Decode": 3.22,
       "runtime.mallocgc": 21.36,
@@ -46,13 +46,13 @@
     "cum_pct": {
       "main.normalizeRoute": 4.28,
       "main.clientFamily": 48.19,
-      "regexp.MustCompile": 0.0,
-      "regexp.compile": 0.0,
-      "main.validEmail": 0.0,
+      "regexp.MustCompile": null,
+      "regexp.compile": null,
+      "main.validEmail": null,
       "main.eventID": 9.59,
       "encoding/json.(*Decoder).Decode": 9.21,
       "runtime.mallocgc": 3.56,
-      "runtime.gcBgMarkWorker": 0.0
+      "runtime.gcBgMarkWorker": null
     }
   }
 }
