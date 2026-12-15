@@ -1,0 +1,32 @@
+File: [kernel.kallsyms]
+Type: cpu
+Time: 1752-08-01 19:10:36 UTC
+Showing nodes accounting for 140.53s, 48.12% of 292.05s total
+Dropped 1017 nodes (cum <= 1.46s)
+Showing top 25 nodes out of 351
+      flat  flat%   sum%        cum   cum%
+       26s  8.90%  8.90%     39.68s 13.59%  regexp.(*Regexp).tryBacktrack
+    13.16s  4.51% 13.41%     13.74s  4.70%  runtime.tryDeferToSpanScan
+       11s  3.77% 17.17%        11s  3.77%  _raw_spin_unlock_irqrestore
+     6.74s  2.31% 19.48%     52.63s 18.02%  runtime.growslice
+     6.63s  2.27% 21.75%     20.53s  7.03%  runtime.mallocgcSmallScanNoHeader
+     6.42s  2.20% 23.95%     10.05s  3.44%  regexp/syntax.(*Inst).MatchRunePos
+     5.84s  2.00% 25.95%      5.89s  2.02%  unicode.SimpleFold
+     5.26s  1.80% 27.75%      5.95s  2.04%  runtime.memclrNoHeapPointers
+        5s  1.71% 29.46%     32.37s 11.08%  regexp/syntax.(*compiler).rune
+     4.95s  1.69% 31.16%     42.05s 14.40%  regexp/syntax.(*compiler).compile
+     4.58s  1.57% 32.73%      5.74s  1.96%  irqentry_exit_to_user_mode
+     4.11s  1.41% 34.13%      4.47s  1.53%  runtime.memmove
+        4s  1.37% 35.50%     64.95s 22.24%  runtime.mallocgc
+     3.95s  1.35% 36.85%         4s  1.37%  runtime.gcmarknewobject
+     3.79s  1.30% 38.15%      4.26s  1.46%  smp_call_function_many_cond
+     3.47s  1.19% 39.34%      5.89s  2.02%  runtime.scanblock
+     3.32s  1.14% 40.48%      8.16s  2.79%  regexp/syntax.(*parser).maybeConcat
+     3.11s  1.06% 41.54%      3.21s  1.10%  regexp.(*inputString).step
+        3s  1.03% 42.57%         3s  1.03%  finish_task_switch.isra.0
+     2.84s  0.97% 43.54%     66.89s 22.91%  regexp/syntax.parse
+     2.84s  0.97% 44.51%         3s  1.03%  runtime.typePointers.next
+     2.68s  0.92% 45.43%      2.74s  0.94%  runtime.step
+     2.63s   0.9% 46.33%      2.79s  0.96%  regexp.minInputLen
+     2.63s   0.9% 47.23%     10.32s  3.53%  regexp/syntax.(*Regexp).Simplify
+     2.58s  0.88% 48.12%     18.42s  6.31%  regexp/syntax.(*parser).push

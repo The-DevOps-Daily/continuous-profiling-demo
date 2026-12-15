@@ -1,0 +1,68 @@
+File: ingest-after
+Build ID: 1320595d4ba029aadf4541304e8d93b7439a33ff
+Type: cpu
+Time: 1754-12-21 06:27:16 UTC
+Showing nodes accounting for 39.68s, 36.64% of 108.32s total
+Dropped 662 nodes (cum <= 0.54s)
+Showing top 60 nodes out of 248
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%     96.21s 88.82%  runtime.goexit
+         0     0%     0%        94s 86.78%  net/http.(*Server).Serve.gowrap3
+     0.21s  0.19%  0.19%     93.84s 86.64%  net/http.(*conn).serve
+         0     0%  0.19%     74.74s 69.00%  net/http.serverHandler.ServeHTTP
+     0.05s 0.049%  0.24%     74.68s 68.95%  net/http.(*ServeMux).ServeHTTP
+     0.16s  0.15%  0.39%     74.47s 68.76%  net/http.HandlerFunc.ServeHTTP
+         0     0%  0.39%     74.32s 68.61%  main.main.func1
+     0.26s  0.24%  0.63%     56.53s 52.19%  main.(*store).add
+         0     0%  0.63%     49.21s 45.43%  main.process (partial-inline)
+     0.42s  0.39%  1.02%     46.68s 43.10%  regexp.(*Regexp).find
+     0.84s  0.78%  1.80%     45.95s 42.42%  regexp.(*Regexp).backtrack
+         0     0%  1.80%     43.32s 39.99%  regexp.(*Regexp).MatchString (partial-inline)
+         0     0%  1.80%     43.32s 39.99%  regexp.(*Regexp).doMatch (inline)
+    28.37s 26.19% 27.99%     42.32s 39.07%  regexp.(*Regexp).tryBacktrack (partial-inline)
+     0.16s  0.15% 28.13%        41s 37.85%  main.clientFamily (partial-inline)
+         0     0% 28.13%     22.53s 20.80%  entry_SYSCALL_64_after_hwframe
+     0.53s  0.49% 28.62%     22.42s 20.70%  do_syscall_64
+     0.26s  0.24% 28.86%     21.74s 20.07%  x64_sys_call
+     0.47s  0.44% 29.30%     17.63s 16.28%  internal/runtime/syscall/linux.Syscall6
+         0     0% 29.30%     16.16s 14.92%  internal/poll.ignoringEINTRIO
+     0.05s 0.049% 29.35%     16.11s 14.87%  syscall.Syscall
+         0     0% 29.35%     15.11s 13.95%  syscall.RawSyscall6
+         0     0% 29.35%     12.68s 11.71%  regexp/syntax.(*Inst).MatchRune
+         0     0% 29.35%     11.37s 10.50%  encoding/json.(*Decoder).Decode
+     0.11s 0.097% 29.45%     11.16s 10.30%  internal/poll.(*FD).Write (inline)
+     0.05s 0.049% 29.49%     11.11s 10.25%  syscall.write
+         0     0% 29.49%     11.05s 10.20%  syscall.Write (inline)
+         0     0% 29.49%     10.84s 10.01%  __x64_sys_write
+         0     0% 29.49%     10.74s  9.91%  ksys_write
+     0.11s 0.097% 29.59%     10.58s  9.77%  vfs_write
+     6.53s  6.03% 35.62%     10.53s  9.72%  regexp/syntax.(*Inst).MatchRunePos
+     0.05s 0.049% 35.67%      9.79s  9.04%  net/http.(*response).finishRequest
+     0.26s  0.24% 35.91%      9.21s  8.50%  __tcp_transmit_skb
+         0     0% 35.91%      8.89s  8.21%  __ip_queue_xmit
+         0     0% 35.91%      8.89s  8.21%  bufio.(*Writer).Flush
+         0     0% 35.91%      8.89s  8.21%  ip_local_out
+         0     0% 35.91%      8.89s  8.21%  ip_queue_xmit
+     0.11s 0.097% 36.01%      8.26s  7.63%  net.(*netFD).Write
+         0     0% 36.01%      8.26s  7.63%  net/http.checkConnErrorWriter.Write
+         0     0% 36.01%      8.16s  7.53%  net.(*conn).Write
+         0     0% 36.01%      8.05s  7.43%  regexp.(*bitState).shouldVisit
+     0.11s 0.097% 36.10%         8s  7.39%  sock_write_iter
+         0     0% 36.10%      7.84s  7.24%  inet_sendmsg
+         0     0% 36.10%      7.84s  7.24%  tcp_sendmsg
+     0.05s 0.049% 36.15%      7.74s  7.14%  tcp_sendmsg_locked
+         0     0% 36.15%      7.47s  6.90%  ip_output
+         0     0% 36.15%      7.42s  6.85%  ip_finish_output
+         0     0% 36.15%      7.37s  6.80%  __ip_finish_output
+     0.11s 0.097% 36.25%      7.37s  6.80%  ip_finish_output2
+     0.11s 0.097% 36.35%      7.26s  6.71%  __dev_queue_xmit
+     0.05s 0.049% 36.39%      7.26s  6.71%  __tcp_push_pending_frames
+         0     0% 36.39%      7.26s  6.71%  encoding/json/v2.Unmarshal
+         0     0% 36.39%      7.26s  6.71%  neigh_hh_output
+         0     0% 36.39%      7.21s  6.66%  tcp_push
+     0.05s 0.049% 36.44%      7.11s  6.56%  encoding/json/v2.unmarshalDecode
+     0.11s 0.097% 36.54%      7.11s  6.56%  handle_softirqs
+     0.05s 0.049% 36.59%      7.11s  6.56%  tcp_write_xmit
+     0.05s 0.049% 36.64%         7s  6.46%  __local_bh_enable_ip
+         0     0% 36.64%      6.95s  6.41%  __do_softirq
+         0     0% 36.64%      6.95s  6.41%  do_softirq.part.0

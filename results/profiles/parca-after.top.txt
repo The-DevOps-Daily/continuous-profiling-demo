@@ -1,0 +1,33 @@
+File: ingest-after
+Build ID: 1320595d4ba029aadf4541304e8d93b7439a33ff
+Type: cpu
+Time: 1754-12-21 06:27:16 UTC
+Showing nodes accounting for 67.63s, 62.44% of 108.32s total
+Dropped 662 nodes (cum <= 0.54s)
+Showing top 25 nodes out of 248
+      flat  flat%   sum%        cum   cum%
+    28.37s 26.19% 26.19%     42.32s 39.07%  regexp.(*Regexp).tryBacktrack
+     6.53s  6.03% 32.22%     10.53s  9.72%  regexp/syntax.(*Inst).MatchRunePos
+     6.32s  5.83% 38.05%      6.37s  5.88%  _raw_spin_unlock_irqrestore
+     5.21s  4.81% 42.86%      5.26s  4.86%  unicode.SimpleFold
+     3.21s  2.96% 45.82%      3.26s  3.01%  regexp.(*inputString).step
+     2.26s  2.09% 47.91%      2.26s  2.09%  crypto/internal/fips140/sha256.blockAVX2
+     1.84s  1.70% 49.61%      5.74s  5.30%  encoding/json/jsontext.(*decoderState).consumeValue
+     1.84s  1.70% 51.31%      1.84s  1.70%  finish_task_switch.isra.0
+     1.05s  0.97% 52.28%      1.05s  0.97%  _raw_spin_unlock_irq
+     1.05s  0.97% 53.26%      1.05s  0.97%  irqentry_exit_to_user_mode
+     1.05s  0.97% 54.23%      1.11s  1.02%  memeqbody
+        1s  0.92% 55.15%      1.95s  1.80%  runtime.mapaccess2_faststr
+     0.84s  0.78% 55.93%      4.37s  4.03%  encoding/json/jsontext.(*decoderState).consumeObject
+     0.84s  0.78% 56.71%     45.95s 42.42%  regexp.(*Regexp).backtrack
+     0.79s  0.73% 57.43%      0.84s  0.78%  runtime.memmove
+     0.68s  0.63% 58.07%      2.58s  2.38%  encoding/json/v2.makeStructArshaler.func2
+     0.68s  0.63% 58.70%      4.84s  4.47%  runtime.mallocgc
+     0.63s  0.58% 59.28%         6s  5.54%  encoding/json/jsontext.(*decoderState).ReadValue
+     0.58s  0.53% 59.82%      0.68s  0.63%  encoding/json/internal/jsonwire.AppendQuote
+     0.58s  0.53% 60.35%      0.58s  0.53%  runtime.memclrNoHeapPointers
+     0.53s  0.49% 60.84%     22.42s 20.70%  do_syscall_64
+     0.47s  0.44% 61.27%     17.63s 16.28%  internal/runtime/syscall/linux.Syscall6
+     0.42s  0.39% 61.66%     46.68s 43.10%  regexp.(*Regexp).find
+     0.42s  0.39% 62.05%      3.84s  3.55%  runtime.futex
+     0.42s  0.39% 62.44%      3.11s  2.87%  runtime.netpoll

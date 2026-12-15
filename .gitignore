@@ -1,0 +1,3 @@
+results/runs/*.bin
+results/runs/.lock
+results/screenshots/*.png

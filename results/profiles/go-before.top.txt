@@ -1,0 +1,34 @@
+File: ingest-before
+Build ID: 0eea7de06f16ba79c287e4d1965b58dfff8537e9
+Type: cpu
+Time: 2026-12-15 21:54:07 UTC
+Duration: 60s, Total samples = 55890ms (93.15%)
+Showing nodes accounting for 27160ms, 48.60% of 55890ms total
+Dropped 680 nodes (cum <= 279.45ms)
+Showing top 25 nodes out of 234
+      flat  flat%   sum%        cum   cum%
+    3430ms  6.14%  6.14%     8720ms 15.60%  regexp.(*Regexp).tryBacktrack
+    2310ms  4.13% 10.27%     2310ms  4.13%  internal/runtime/syscall/linux.Syscall6
+    2110ms  3.78% 14.05%     2880ms  5.15%  runtime.tryDeferToSpanScan
+    1320ms  2.36% 16.41%     2510ms  4.49%  regexp/syntax.(*Inst).MatchRunePos
+    1310ms  2.34% 18.75%     1340ms  2.40%  unicode.SimpleFold
+    1290ms  2.31% 21.06%     1340ms  2.40%  regexp.(*bitState).shouldVisit (inline)
+    1290ms  2.31% 23.37%     7200ms 12.88%  regexp/syntax.(*compiler).inst (inline)
+    1250ms  2.24% 25.60%     1250ms  2.24%  runtime.memclrNoHeapPointers
+    1150ms  2.06% 27.66%     3360ms  6.01%  runtime.scanObject
+    1080ms  1.93% 29.59%     1080ms  1.93%  runtime.futex
+    1000ms  1.79% 31.38%     1000ms  1.79%  runtime.memmove
+     970ms  1.74% 33.12%    10080ms 18.04%  runtime.growslice
+     830ms  1.49% 34.60%     1080ms  1.93%  runtime.typePointers.next
+     790ms  1.41% 36.02%    11940ms 21.36%  runtime.mallocgc
+     740ms  1.32% 37.34%      740ms  1.32%  runtime.madvise
+     700ms  1.25% 38.59%      720ms  1.29%  regexp.(*inputString).step
+     700ms  1.25% 39.85%      700ms  1.25%  runtime.asyncPreempt
+     660ms  1.18% 41.03%      670ms  1.20%  runtime.heapSetTypeSmallHeader (inline)
+     650ms  1.16% 42.19%     1110ms  1.99%  runtime.scanblock
+     630ms  1.13% 43.32%      860ms  1.54%  runtime.gcmarknewobject
+     620ms  1.11% 44.43%     4450ms  7.96%  runtime.mallocgcSmallScanNoHeader
+     600ms  1.07% 45.50%     8280ms 14.81%  regexp/syntax.(*compiler).compile
+     590ms  1.06% 46.56%      590ms  1.06%  runtime.nextFreeFast (inline)
+     570ms  1.02% 47.58%     1640ms  2.93%  regexp/syntax.(*parser).maybeConcat
+     570ms  1.02% 48.60%    13770ms 24.64%  regexp/syntax.parse

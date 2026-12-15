@@ -1,0 +1,35 @@
+{
+  "id": "r1-after-agent-on",
+  "version": "after",
+  "agent": "on",
+  "rep": 1,
+  "rate": 200,
+  "start": "2026-12-15T21:29:29.906Z",
+  "end": "2026-12-15T21:30:29.962Z",
+  "stamp": "cf21be3b2c94d0fd",
+  "wall_s": 60.046064376831055,
+  "service_cpu_s": 25.745598,
+  "service_cores": 0.4287641207994643,
+  "agent_cpu_s": 1.417535,
+  "agent_cores": 0.02360745895191359,
+  "agent_mem_current_bytes": 166187008,
+  "agent_mem_peak_bytes": 363130880,
+  "service_mem_bytes": 9904128,
+  "loadavg": "1.51 1.21 0.89",
+  "requests": 12000,
+  "achieved_rate": 200.0168327999299,
+  "success": 1,
+  "status_codes": {
+    "200": 12000
+  },
+  "errors": [],
+  "duration_s": 59.994950585,
+  "latency_ms": {
+    "p50": 2.031596,
+    "p90": 4.062308,
+    "p95": 5.474611,
+    "p99": 9.371111,
+    "max": 37.182846,
+    "mean": 2.535127
+  }
+}

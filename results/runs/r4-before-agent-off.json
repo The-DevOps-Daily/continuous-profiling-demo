@@ -1,0 +1,35 @@
+{
+  "id": "r4-before-agent-off",
+  "version": "before",
+  "agent": "off",
+  "rep": 4,
+  "rate": 200,
+  "start": "2026-12-15T21:45:54.791Z",
+  "end": "2026-12-15T21:46:54.826Z",
+  "stamp": "cf21be3b2c94d0fd",
+  "wall_s": 60.02932047843933,
+  "service_cpu_s": 59.740466,
+  "service_cores": 0.9951881101412254,
+  "agent_cpu_s": null,
+  "agent_cores": null,
+  "agent_mem_current_bytes": null,
+  "agent_mem_peak_bytes": null,
+  "service_mem_bytes": 10637312,
+  "loadavg": "1.54 1.28 1.12",
+  "requests": 12000,
+  "achieved_rate": 200.01479068707457,
+  "success": 1,
+  "status_codes": {
+    "200": 12000
+  },
+  "errors": [],
+  "duration_s": 59.995563122,
+  "latency_ms": {
+    "p50": 4.535143,
+    "p90": 9.854737,
+    "p95": 14.322107,
+    "p99": 38.053576,
+    "max": 227.194584,
+    "mean": 6.321551
+  }
+}

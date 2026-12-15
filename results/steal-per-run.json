@@ -1,0 +1,102 @@
+{
+ "r1-after-agent-off": {
+  "samples": 4,
+  "steal_pct_service_cores": 6.43,
+  "steal_pct_all": 5.58
+ },
+ "r1-after-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 10.15,
+  "steal_pct_all": 8.57
+ },
+ "r1-before-agent-off": {
+  "samples": 0,
+  "steal_pct_service_cores": null,
+  "steal_pct_all": null
+ },
+ "r1-before-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 11.81,
+  "steal_pct_all": 10.02
+ },
+ "r2-after-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 5.11,
+  "steal_pct_all": 4.46
+ },
+ "r2-after-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 6.36,
+  "steal_pct_all": 5.8
+ },
+ "r2-before-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 9.1,
+  "steal_pct_all": 7.24
+ },
+ "r2-before-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 5.75,
+  "steal_pct_all": 4.91
+ },
+ "r3-after-agent-off": {
+  "samples": 6,
+  "steal_pct_service_cores": 3.16,
+  "steal_pct_all": 2.9
+ },
+ "r3-after-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 4.44,
+  "steal_pct_all": 3.97
+ },
+ "r3-before-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 3.94,
+  "steal_pct_all": 3.38
+ },
+ "r3-before-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 11.56,
+  "steal_pct_all": 9.74
+ },
+ "r4-after-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 9.24,
+  "steal_pct_all": 7.83
+ },
+ "r4-after-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 6.08,
+  "steal_pct_all": 5.45
+ },
+ "r4-before-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 6.94,
+  "steal_pct_all": 5.58
+ },
+ "r4-before-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 9.75,
+  "steal_pct_all": 7.99
+ },
+ "r5-after-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 6.3,
+  "steal_pct_all": 5.47
+ },
+ "r5-after-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 1.64,
+  "steal_pct_all": 1.57
+ },
+ "r5-before-agent-off": {
+  "samples": 5,
+  "steal_pct_service_cores": 2.67,
+  "steal_pct_all": 2.32
+ },
+ "r5-before-agent-on": {
+  "samples": 5,
+  "steal_pct_service_cores": 2.76,
+  "steal_pct_all": 2.43
+ }
+}

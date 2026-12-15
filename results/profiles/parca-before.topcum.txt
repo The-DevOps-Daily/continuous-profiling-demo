@@ -1,0 +1,67 @@
+File: [kernel.kallsyms]
+Type: cpu
+Time: 1752-08-01 19:10:36 UTC
+Showing nodes accounting for 94.84s, 32.47% of 292.05s total
+Dropped 1017 nodes (cum <= 1.46s)
+Showing top 60 nodes out of 351
+      flat  flat%   sum%        cum   cum%
+         0     0%     0%    274.05s 93.84%  runtime.goexit
+         0     0%     0%    229.47s 78.57%  net/http.(*Server).Serve.gowrap3
+     0.11s 0.036% 0.036%    229.42s 78.55%  net/http.(*conn).serve
+         0     0% 0.036%    211.32s 72.36%  net/http.serverHandler.ServeHTTP
+         0     0% 0.036%    211.26s 72.34%  net/http.(*ServeMux).ServeHTTP
+         0     0% 0.036%    211.21s 72.32%  net/http.HandlerFunc.ServeHTTP
+     0.05s 0.018% 0.054%    211.11s 72.28%  main.main.func1
+     0.05s 0.018% 0.072%    193.21s 66.16%  main.(*store).add
+     0.05s 0.018%  0.09%    185.26s 63.43%  main.process (partial-inline)
+     0.05s 0.018%  0.11%    137.05s 46.93%  regexp.MustCompile (inline)
+         0     0%  0.11%       137s 46.91%  regexp.Compile
+     0.74s  0.25%  0.36%    136.58s 46.77%  regexp.compile (partial-inline)
+     0.16s 0.054%  0.41%    123.47s 42.28%  main.clientFamily (partial-inline)
+         0     0%  0.41%     68.11s 23.32%  regexp/syntax.Parse
+     2.84s  0.97%  1.39%     66.89s 22.91%  regexp/syntax.parse
+        4s  1.37%  2.76%     64.95s 22.24%  runtime.mallocgc
+     0.42s  0.14%  2.90%     64.47s 22.08%  runtime.systemstack
+     0.11s 0.036%  2.94%     58.53s 20.04%  main.normalizeRoute
+     6.74s  2.31%  5.24%     52.63s 18.02%  runtime.growslice
+     0.74s  0.25%  5.50%     47.11s 16.13%  regexp/syntax.Compile (partial-inline)
+     0.32s  0.11%  5.60%     44.53s 15.25%  regexp.(*Regexp).find
+     1.05s  0.36%  5.97%        44s 15.07%  regexp.(*Regexp).backtrack
+     4.95s  1.69%  7.66%     42.05s 14.40%  regexp/syntax.(*compiler).compile (partial-inline)
+         0     0%  7.66%     41.84s 14.33%  regexp.(*Regexp).MatchString (partial-inline)
+         0     0%  7.66%     41.84s 14.33%  regexp.(*Regexp).doMatch (inline)
+       26s  8.90% 16.56%     39.68s 13.59%  regexp.(*Regexp).tryBacktrack (partial-inline)
+         0     0% 16.56%     36.68s 12.56%  regexp/syntax.(*compiler).inst (partial-inline)
+         0     0% 16.56%     33.42s 11.44%  entry_SYSCALL_64_after_hwframe
+     1.37s  0.47% 17.03%     33.37s 11.43%  do_syscall_64
+         0     0% 17.03%        33s 11.30%  runtime.gcBgMarkStartWorkers.gowrap1
+         0     0% 17.03%        33s 11.30%  runtime.gcBgMarkWorker
+        5s  1.71% 18.74%     32.37s 11.08%  regexp/syntax.(*compiler).rune (partial-inline)
+     0.26s  0.09% 18.83%     31.16s 10.67%  x64_sys_call
+         0     0% 18.83%     28.32s  9.70%  runtime.gcBgMarkWorker.func2 (partial-inline)
+     0.11s 0.036% 18.87%     28.11s  9.62%  runtime.gcDrain
+        2s  0.68% 19.55%     25.79s  8.83%  regexp/syntax.(*parser).literal (partial-inline)
+     0.79s  0.27% 19.82%        21s  7.19%  runtime.newobject
+     6.63s  2.27% 22.09%     20.53s  7.03%  runtime.mallocgcSmallScanNoHeader
+         0     0% 22.09%     20.16s  6.90%  runtime.gcDrainMarkWorkerFractional
+     2.58s  0.88% 22.98%     18.42s  6.31%  regexp/syntax.(*parser).push
+     0.26s  0.09% 23.07%     17.74s  6.07%  runtime.markroot
+         0     0% 23.07%     17.42s  5.97%  regexp/syntax.(*parser).newRegexp
+     0.58s   0.2% 23.27%        17s  5.82%  internal/runtime/syscall/linux.Syscall6
+         0     0% 23.27%        16s  5.48%  internal/poll.ignoringEINTRIO
+         0     0% 23.27%     15.89s  5.44%  syscall.Syscall
+     0.89s  0.31% 23.57%     15.42s  5.28%  runtime.mallocgcSmallScanHeader
+         0     0% 23.57%     15.11s  5.17%  syscall.RawSyscall6
+    13.16s  4.51% 28.08%     13.74s  4.70%  runtime.tryDeferToSpanScan
+     0.11s 0.036% 28.11%     13.05s  4.47%  runtime.(*mcache).nextFree
+     0.05s 0.018% 28.13%     12.68s  4.34%  runtime.markroot.func1
+     0.42s  0.14% 28.28%     12.37s  4.23%  runtime.(*mcache).refill
+     0.05s 0.018% 28.29%     12.26s  4.20%  encoding/json.(*Decoder).Decode
+     1.16s   0.4% 28.69%     12.05s  4.13%  regexp/syntax.(*parser).collapse (partial-inline)
+         0     0% 28.69%     11.68s  4.00%  regexp/syntax.(*Inst).MatchRune
+       11s  3.77% 32.46%        11s  3.77%  _raw_spin_unlock_irqrestore
+         0     0% 32.46%     10.89s  3.73%  internal/poll.(*FD).Write (inline)
+         0     0% 32.46%     10.89s  3.73%  syscall.Write (inline)
+         0     0% 32.46%     10.89s  3.73%  syscall.write
+     0.05s 0.018% 32.47%     10.68s  3.66%  __x64_sys_write
+         0     0% 32.47%     10.63s  3.64%  ksys_write
