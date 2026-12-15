@@ -30,7 +30,7 @@ Nothing listens on a public interface: the service, Parca (7070) and the agent (
 | Path | What it does |
 |---|---|
 | `service/` | The API. `rules_before.go` compiles regexes inside `normalizeRoute` and `clientFamily` on every call; `rules_after.go` compiles them once. The build tag `before` picks the slow file. `rules_test.go` checks both builds give identical results on 1,000 seeded events. |
-| `scripts/01-gen-load.py` | Seeded (Python `random`, seed 20261218) batches of 25 request-log events, plus the vegeta targets file. |
+| `scripts/01-gen-load.py` | Seeded (Python `random`, seed 20261218) batches of 25 request-log events, plus the vegeta targets file. vegeta replays the 200 bodies, so after the first pass nearly every event is a duplicate: it still goes through validation, route normalization and client classification, then is dropped before the counters. |
 | `scripts/00-setup.sh` | Installs pinned versions with checksum checks, builds `ingest-before` and `ingest-after`, writes `results/environment.txt`. |
 | `scripts/lib.sh` | CPU layout: the service gets cores 0-1 (GOMAXPROCS=2), the load generator core 3, the Parca server cores 2-3. The agent is not pinned. |
 | `scripts/02-run-matrix.sh` | Per repetition: {before, after} x {agent off, agent on}, order alternated each repetition. 15 s warm-up, 60 s measured. Service and agent CPU come from their cgroup `cpu.stat`, agent memory from `memory.current` and `memory.peak`, latency from vegeta (open-loop, fixed rate). Each run is stamped with a hash of the code, inputs and binaries; the script refuses to mix stamps. |
@@ -49,9 +49,9 @@ One s-4vcpu-8gb DigitalOcean droplet (shared vCPUs, Ubuntu 24.04, kernel 6.8), 2
 | after, agent off | 0.384 | 1.91 ms | 6.8 ms |
 
 - The fix saved 0.591 cores (60.6%) at the same rate; every one of the 5 paired repetitions saved between 0.528 and 0.653 cores.
-- Parca Agent used 0.019 cores on average (0.012 to 0.036 over 10 runs) and about 130 to 165 MB of cgroup memory during the runs (peaks 170 to 346 MB; the highest was the first start, while it uploaded symbols for about 130 files).
-- On the fixed build, the agent made no measurable difference to the service: paired CPU change -0.002 cores, p99 change -0.01 ms.
-- Parca's samples added up to 94.5% of the CPU the service's cgroup counted. Its hot-path numbers match Go's own profiler: `regexp.MustCompile` was 0.456 cores in Parca and 0.450 cores in Go pprof.
+- Parca Agent's cgroup used 0.019 cores on average (0.012 to 0.036 over 10 measured minutes, three agent starts) and 128 to 166 MiB of memory (peaks 171 to 346 MiB; the highest was the first start, which made 133 symbol upload attempts).
+- On the fixed build we detected no consistent change with the agent on: paired CPU change -0.002 cores (-0.068 to +0.041), p99 change -0.01 ms (-2.2 to +2.9 ms), 5 pairs. On the slow build p99 was higher with the agent in 4 of 5 pairs, but steal time and that build's own p99 swings are too large to tell.
+- Parca's samples added up to about 94.5% of the CPU the service's cgroup counted. Its hot-path numbers match Go's own profiler: `regexp.MustCompile` was 0.456 cores in Parca and 0.450 cores in Go pprof.
 
 Details: [`results/summary.md`](results/summary.md), [`results/profiles/shares.json`](results/profiles/shares.json), [`results/steal-per-run.json`](results/steal-per-run.json), [`results/agent-memory.tsv`](results/agent-memory.tsv).
 
